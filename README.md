@@ -1,0 +1,2 @@
+# AuroraSyncReviews
+Movies/Series Reviewer
