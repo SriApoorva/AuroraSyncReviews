@@ -4,7 +4,7 @@ An **AI-generated landing page** created with **Z.ai (GLM-4.6 Model)** using **N
 It features a sleek, cinematic-themed layout and a fully functional contact form powered by **FormSubmit**.
 
 Live Preview  
-[View on Z.ai](https://chat.z.ai/space/n0qz9871fgs0-art)**  
+[View on Z.ai](https://chat.z.ai/space/q06bk9g3qf40-art)**  
 
 About the Project
 This landing page was built using **Z.ai prompt engineering** and designed to showcase a modern, film-inspired web experience.
