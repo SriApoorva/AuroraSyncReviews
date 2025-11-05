@@ -1,0 +1,116 @@
+/* AuroraSync Reviews - Custom Styles */
+
+:root {
+  --aurora-teal: #14b8a6;
+  --aurora-violet: #8b5cf6;
+  --aurora-indigo: #6366f1;
+  --aurora-cyan: #06b6d4;
+  --aurora-navy: #0a0f2c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global animated aurora background */
+.aurora-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(1200px 600px at 10% 20%, rgba(99, 102, 241, 0.15), transparent 60%),
+    radial-gradient(900px 500px at 80% 10%, rgba(20, 184, 166, 0.15), transparent 60%),
+    radial-gradient(800px 500px at 20% 80%, rgba(6, 182, 212, 0.12), transparent 60%),
+    radial-gradient(900px 600px at 90% 80%, rgba(139, 92, 246, 0.12), transparent 60%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(10, 15, 44, 0.35) 100%);
+  filter: blur(0.5px) saturate(120%);
+  animation: auroraFloat 18s ease-in-out infinite alternate;
+}
+
+/* Additional aurora layer specific to Hero */
+.aurora-layer {
+  background: radial-gradient(700px 400px at 20% 30%, rgba(139, 92, 246, 0.25), transparent 60%),
+    radial-gradient(700px 400px at 80% 20%, rgba(20, 184, 166, 0.25), transparent 60%),
+    radial-gradient(700px 450px at 40% 80%, rgba(6, 182, 212, 0.2), transparent 60%),
+    radial-gradient(700px 480px at 90% 70%, rgba(99, 102, 241, 0.2), transparent 60%);
+  filter: blur(1px) contrast(105%);
+  animation: auroraDrift 22s ease-in-out infinite alternate;
+}
+
+@keyframes auroraFloat {
+  0% {
+    transform: translateY(-2%) scale(1.01);
+  }
+  100% {
+    transform: translateY(2%) scale(1.02);
+  }
+}
+
+@keyframes auroraDrift {
+  0% {
+    transform: translate(-1%, -1%) scale(1.02) rotate(-0.2deg);
+  }
+  100% {
+    transform: translate(1%, 1%) scale(1.03) rotate(0.2deg);
+  }
+}
+
+/* Gradient text helper */
+.gradient-text {
+  background: linear-gradient(90deg, var(--aurora-teal), var(--aurora-violet), var(--aurora-indigo), var(--aurora-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Glassmorphism card */
+.glass {
+  box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.04) inset, 0 8px 24px rgba(2, 6, 23, 0.35);
+}
+
+/* Footer stripe */
+.aurora-stripe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--aurora-teal), var(--aurora-violet), var(--aurora-indigo), var(--aurora-cyan));
+  filter: drop-shadow(0 0 12px rgba(99, 102, 241, 0.6));
+}
+
+/* Social icon button */
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 200ms ease;
+}
+.icon-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 16px rgba(99, 102, 241, 0.6), 0 0 28px rgba(6, 182, 212, 0.4);
+}
+
+/* Modal transitions (JS toggles display) */
+#reviewModal[open] {
+  opacity: 1;
+}
+
+/* Simple star color utility for ratings */
+.star {
+  color: #fbbf24; /* amber-400 */
+}
+
+/* Smaller utility refinements */
+input::placeholder, textarea::placeholder { color: rgba(255,255,255,.6); }
+
+/***** Light theme tweaks *****/
+@media (prefers-color-scheme: light) {
+  .icon-button { color: #0f172a; border-color: rgba(15, 23, 42, 0.15); background: rgba(15, 23, 42, 0.06); }
+  .icon-button:hover { background: rgba(15, 23, 42, 0.12); box-shadow: 0 0 16px rgba(99, 102, 241, 0.25), 0 0 28px rgba(6, 182, 212, 0.2); }
+}
